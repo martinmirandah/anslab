@@ -126,6 +126,7 @@ section.alt { background: var(--bg-alt); }
 .support-logos img { height: 72px; width: auto; }
 .support-logos img.logo-tall { height: 104px; }
 .support-logos img.logo-dark { height: 60px; border-radius: 8px; }
+.support-logos img.logo-libin { height: 88px; }
 
 /* Team layout: centered titles and small groups */
 .team .eyebrow, .team h2, .team .subhead { text-align: center; }
