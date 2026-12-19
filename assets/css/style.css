@@ -121,6 +121,8 @@ section.alt { background: var(--bg-alt); }
 .support-band .eyebrow { margin-bottom: 18px; }
 .support-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 40px; }
 .support-logos img { height: 72px; width: auto; }
+.support-logos img.logo-tall { height: 104px; }
+.support-logos img.logo-dark { height: 60px; border-radius: 8px; }
 
 /* Team layout: centered titles and small groups */
 .team .eyebrow, .team h2, .team .subhead { text-align: center; }
