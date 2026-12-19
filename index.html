@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANS Lab · Autonomic Physiology &amp; Computational Modeling</title>
+  <meta name="description" content="ANS Lab: Autonomic Physiology and Computational Modeling Laboratory.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="alternate" hreflang="es" href="es/">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a href="#home" class="brand">
+      <img src="assets/img/icon.png" alt="">
+      <span>ANS<small>LAB</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <ul class="nav-links" onclick="this.classList.remove('open')">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="lang-switch" href="es/" hreflang="es" lang="es">ES</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================= HOME ================= -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">Welcome to the ANS Lab</p>
+        <h1>We study the autonomic nervous system by combining experimental physiology and computational modeling.</h1>
+        <a href="#research" class="btn btn-primary">Our research</a>
+        <a href="#contact" class="btn btn-outline">Join the lab</a>
+      </div>
+      <img class="hero-logo" src="assets/img/logo.png" alt="ANS Lab — Autonomic Physiology & Computational Modeling">
+    </div>
+  </section>
+
+  <!-- ================= RESEARCH ================= -->
+  <section id="research">
+    <div class="container">
+      <p class="eyebrow">Research</p>
+      <h2>Research lines</h2>
+      <p class="section-intro">
+        <!-- EDIT -->
+        Our work lies at the intersection of physiology and mathematical modeling.
+      </p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon">♥</div>
+          <h3>Postural tachycardia syndrome</h3>
+          <p>We investigate the pathophysiology of postural orthostatic tachycardia syndrome (POTS), integrating cardiovascular control and cerebral autoregulation to identify the triggers of cardiovascular and cerebrovascular instability in the upright posture.</p>
+        </div>
+        <div class="card">
+          <div class="icon">〰</div>
+          <h3>Physiology-based mathematical models</h3>
+          <p>We combine the analysis of physiological signals with our understanding of regulatory mechanisms to build mechanistic models of the cardiovascular system and of C-fibers in chronic pain.</p>
+        </div>
+        <div class="card">
+          <div class="icon">∑</div>
+          <h3>Machine learning</h3>
+          <p>We apply machine learning to physiological data to develop markers that improve the diagnosis of POTS and other orthostatic intolerance syndromes.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Active funding</h3>
+      <div class="funding">
+        <div class="fund-card">
+          <div class="fund-head">
+            <span class="funder">Standing Up to POTS</span>
+            <span class="tag">Active</span>
+          </div>
+          <h4>Early diagnosis of POTS through arterial pressure waveform analysis and artificial intelligence</h4>
+          <p><strong>Goals:</strong> We aim to optimize the diagnostic process and clinical management of postural orthostatic tachycardia syndrome (POTS) by validating a diagnostic framework based on arterial blood pressure (BP) waveform analysis and machine learning. This framework will enable identification of POTS during supine rest, potentially reducing reliance on prolonged head-up tilt testing. In addition, we will investigate the use of BP waveform features to phenotype POTS during the first minute of the head-up tilt test, with the goal of gaining insight into underlying physiological mechanisms.</p>
+        </div>
+        <div class="fund-card">
+          <div class="fund-head">
+            <span class="funder">Avanza UC</span>
+            <span class="tag">Active</span>
+          </div>
+          <h4>A digital twin of small nerve fibers: a mathematical framework to evaluate post-infectious neuropathy</h4>
+          <p><strong>Goal:</strong> To develop a mechanistic mathematical model of human C-fibers capable of reproducing and predicting their electrophysiological alterations in post-COVID small-fiber neuropathy. The model will be fitted to microneurography recordings from healthy volunteers and people with long COVID, to identify which ion-channel or pump alterations best explain post-infectious small-fiber neuropathy.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TEAM ================= -->
+  <section id="team" class="alt team">
+    <div class="container">
+      <p class="eyebrow">Team</p>
+      <h2>Who we are</h2>
+
+      <h3 class="subhead">Principal investigator</h3>
+      <div class="grid grid-center grid-one">
+        <!-- To add a photo: save it in assets/img/equipo/ and change the .photo style -->
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/martin-miranda.jpg')"></div>
+          <h3>Martín Miranda-Hurtado</h3>
+          <div class="role">Principal Investigator</div>
+          <p class="affil">Assistant Professor, School of Nursing, Pontificia Universidad Católica de Chile</p>
+          <p class="affil">Adjunct Assistant Professor, Libin Cardiovascular Institute, University of Calgary</p>
+          <div class="links"><a href="mailto:mlmiranda@uc.cl">Email</a> · <a href="https://orcid.org/0000-0001-8587-1531">ORCID</a></div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Researchers</h3>
+      <div class="grid grid-center grid-two">
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/rafael.jpg')"></div>
+          <h3>Rafael Kaempfer</h3>
+          <div class="role">Affiliated Researcher</div>
+          <p class="affil">iHEALTH, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/carlos-valle.jpg')"></div>
+          <h3>Carlos Valle</h3>
+          <div class="role">Affiliated Researcher</div>
+          <p class="affil">Center for Technological Research in Cyber-Physical Systems, Pontificia Universidad Católica de Chile</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Graduate students</h3>
+      <div class="grid grid-5">
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/consuelo-marambio.jpg')"></div>
+          <h3>Consuelo Marambio</h3>
+          <div class="role">PhD Student, Medical Sciences</div>
+          <p class="affil">Faculty of Medicine, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/claudia-escobar.jpg')"></div>
+          <h3>Claudia Escobar</h3>
+          <div class="role">MSc Student, Nursing</div>
+          <p class="affil">School of Nursing, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/kristel-jaime.jpg')"></div>
+          <h3>Kristel Jaime</h3>
+          <div class="role">MSc Student, Nursing</div>
+          <p class="affil">School of Nursing, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/paloma-rojas.jpg')"></div>
+          <h3>Paloma Rojas</h3>
+          <div class="role">MSc Student, Nursing</div>
+          <p class="affil">School of Nursing, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/francisco-moya.jpg')"></div>
+          <h3>Francisco Moya</h3>
+          <div class="role">MSc Student, Medical Sciences</div>
+          <p class="affil">Faculty of Medicine, Pontificia Universidad Católica de Chile</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Undergraduate students</h3>
+      <div class="grid grid-6 compact">
+        <div class="member">
+          <div class="photo"></div>
+          <h3>Sebastián Vallejos</h3>
+          <div class="role">Undergraduate Student, Biomedical Engineering (5th year)</div>
+          <p class="affil">School of Engineering, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/danitza-barros.jpg')"></div>
+          <h3>Danitza Barros</h3>
+          <div class="role">Undergraduate Student, Nursing (4th year)</div>
+          <p class="affil">School of Nursing, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/javiera-valenzuela.jpg')"></div>
+          <h3>Javiera Valenzuela</h3>
+          <div class="role">Undergraduate Student, Nursing (4th year)</div>
+          <p class="affil">School of Nursing, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo"></div>
+          <h3>Josué Salinas</h3>
+          <div class="role">Undergraduate Student, Kinesiology (4th year)</div>
+          <p class="affil">School of Health Sciences, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo" style="background-image:url('assets/img/equipo/benjamin-cabezas.jpg')"></div>
+          <h3>Benjamín Cabezas</h3>
+          <div class="role">Undergraduate Student, Nursing (2nd year)</div>
+          <p class="affil">School of Nursing, Pontificia Universidad Católica de Chile</p>
+        </div>
+        <div class="member">
+          <div class="photo"></div>
+          <h3>Constanza Pavez</h3>
+          <div class="role">Undergraduate Student, Occupational Therapy (1st year)</div>
+          <p class="affil">School of Health Sciences, Pontificia Universidad Católica de Chile</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">Collaborators</h3>
+      <ul class="collab-list">
+        <li><div class="avatar" style="background-image:url('assets/img/equipo/satish-raj.jpg')"></div><div><strong><a href="https://profiles.ucalgary.ca/satish-raj">Satish R. Raj</a></strong><span>Libin Cardiovascular Institute, University of Calgary, Canada</span></div></li>
+        <li><div class="avatar" style="background-image:url('assets/img/equipo/margarita-calvo.jpg')"></div><div><strong><a href="https://www.neuropainlab.cl/portfolio-collections/my-portfolio/project-title-1">Margarita Calvo Bascuñán</a></strong><span>Faculty of Biological Sciences, Pontificia Universidad Católica de Chile</span></div></li>
+        <li><div class="avatar" style="background-image:url('assets/img/equipo/gustavo-torres.jpg')"></div><div><strong>Gustavo Torres</strong><span>Department of Physical Therapy, School of Health Sciences, Pontificia Universidad Católica de Chile</span></div></li>
+        <li><div class="avatar" style="background-image:url('assets/img/equipo/juan-carlos-casar.jpg')"></div><div><strong>Juan Carlos Casar</strong><span>Department of Neurology, Pontificia Universidad Católica de Chile</span></div></li>
+        <li><div class="avatar" style="background-image:url('assets/img/equipo/juan-idiaquez.jpg')"></div><div><strong>Juan Idiáquez</strong><span>Department of Neurology, Pontificia Universidad Católica de Chile</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PUBLICATIONS ================= -->
+  <section id="publications">
+    <div class="container">
+      <p class="eyebrow">Publications</p>
+      <h2>Selected publications</h2>
+      <p class="section-intro">Full list on <a href="https://orcid.org/0000-0001-8587-1531">ORCID</a>.</p>
+
+      <h3 class="pub-year">2026</h3>
+      <ul class="pub-list">
+        <li>
+          <span class="authors"><strong>Miranda-Hurtado M</strong>, Bayat S, Al-Khaz'Aly A, Hira R, McDonnell A, Bourne KM, Saleh C, Idiaquez J, Valle C, Edgell H, Sheldon RS, Raj SR.</span>
+          <span class="title">Early detection of postural orthostatic tachycardia syndrome using pulse wave analysis and machine learning.</span>
+          <span class="venue">IEEE Journal of Biomedical and Health Informatics</span>, 2026.
+          <a href="https://doi.org/10.1109/JBHI.2026.3760764">DOI</a> <span class="tag">In press</span>
+        </li>
+        <li>
+          <span class="authors">Marambio-Coloma C, <strong>Miranda-Hurtado M</strong>, Basoalto R, Bugedo G, Bruhn A, Damiani LF.</span>
+          <span class="title">Identification and characterization of reverse triggering in acute hypoxemic respiratory failure using an automated tool.</span>
+          <span class="venue">Respiratory Care</span>, 2026.
+          <a href="https://doi.org/10.1177/19433654261436371">DOI</a>
+        </li>
+        <li>
+          <span class="authors"><strong>Miranda-Hurtado M</strong>, Hira R, Bourne KM, Ranada S, Baker JR, Sheldon RS, Raj SR.</span>
+          <span class="title">Stroke volume reduction impairs cerebrovascular regulation through ETCO<sub>2</sub> in postural orthostatic tachycardia syndrome.</span>
+          <span class="venue">Clinical Autonomic Research</span>, 2026.
+          <a href="https://doi.org/10.1007/s10286-025-01181-1">DOI</a>
+        </li>
+      </ul>
+      <h3 class="pub-year">2025</h3>
+      <ul class="pub-list">
+        <li>
+          <span class="authors"><strong>Miranda-Hurtado M</strong>, Kaempfer R, Geddes JR, Olufsen MS, Rodriguez-Fernandez M.</span>
+          <span class="title">Unraveling autonomic cardiovascular control complexity during orthostatic stress: Insights from a mathematical model.</span>
+          <span class="venue">Mathematical Biosciences</span>, 2025.
+          <a href="https://doi.org/10.1016/j.mbs.2024.109306">DOI</a>
+        </li>
+        <li>
+          <span class="authors">Mardones F, Rosso P, Farías-Jofre M, Ulloa S, Villarroel L, Caulier-Cisterna R, <strong>Miranda-Hurtado M</strong>, Erazo Á, Lanyon-Alarcón G.</span>
+          <span class="title">Neonatal anthropometry outcomes comparing two gestational weight gain standards.</span>
+          <span class="venue">Obstetrics &amp; Gynecology International Journal</span>, 2025.
+          <a href="https://doi.org/10.15406/ogij.2025.16.00786">DOI</a>
+        </li>
+      </ul>
+      <h3 class="pub-year">2024</h3>
+      <ul class="pub-list">
+        <li>
+          <span class="authors">Langarica S, de la Vega D, Cariman N, <strong>Miranda M</strong>, Andrade DC, Núñez F, Rodriguez-Fernandez M.</span>
+          <span class="title">Deep learning-based glucose prediction models: A guide for practitioners and a curated dataset for improved diabetes management.</span>
+          <span class="venue">IEEE Open Journal of Engineering in Medicine and Biology</span>, 2024.
+          <a href="https://doi.org/10.1109/OJEMB.2024.3365290">DOI</a>
+        </li>
+      </ul>
+      <h3 class="pub-year">2023</h3>
+      <ul class="pub-list">
+        <li>
+          <span class="authors"><strong>Miranda-Hurtado M</strong>, Steinback CD, Davenport MH, Rodriguez-Fernandez M.</span>
+          <span class="title">Increased respiratory modulation of cardiovascular control reflects improved blood pressure regulation in pregnancy.</span>
+          <span class="venue">Frontiers in Physiology</span>, 2023.
+          <a href="https://doi.org/10.3389/fphys.2023.1070368">DOI</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= NEWS ================= -->
+  <section id="news" class="alt">
+    <div class="container">
+      <p class="eyebrow">News</p>
+      <h2>Latest news</h2>
+      <div class="news-item">
+        <time datetime="2026-12">Dec 2026</time>
+        <div>The new ANS Lab website is live!</div>
+      </div>
+      <article class="news-item">
+        <time datetime="2026-12-01">Dec 2026</time>
+        <div>
+          <h3>Interview on Cooperativa Ciencia: AI to detect POTS</h3>
+          <p>On the program «Sin Gravedad» from Cooperativa Ciencia, Dr. Martín Miranda talked about postural orthostatic tachycardia syndrome (POTS), a form of dysautonomia that mostly affects women and often takes years to diagnose.</p>
+          <p>He presented our project, funded by Standing Up to POTS together with the University of Calgary, which uses artificial intelligence to analyze early changes in the arterial pressure waveform as soon as a person stands up. Initial tests in 100 Canadian participants reached an accuracy of around 90%; the next step is external validation in a larger cohort that will include Chilean patients.</p>
+          <a href="https://www.cooperativaciencia.cl/radiociencia/2026/12/01/inteligencia-artificial-para-detectar-un-sindrome-poco-conocido-y-que-afecta-mayormente-a-mujeres/">Read on Cooperativa Ciencia (in Spanish) →</a>
+        </div>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11">Nov 2026</time>
+        <div>
+          <h3>First place at the XVI FENEECh Research Congress 2026</h3>
+          <p>Congratulations to Benjamín Cabezas Marín and Danitza Barros Sánchez, who won first place in the primary research category at the XVI FENEECh Research Congress 2026.</p>
+          <p>They presented the work <em>“Clinical profile and autonomic response according to joint hypermobility in a cohort referred for autonomic evaluation”</em>, carried out at the ANS Lab UC under the supervision of Dr. Martín Miranda-Hurtado, together with Drs. Juan Carlos Casar Leturia and Juan Idiáquez Cabezas.</p>
+          <a href="https://www.instagram.com/p/DgQr0lGG1A-/">View on Instagram →</a>
+        </div>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-04">Apr 2026</time>
+        <div>
+          <h3>International funding from Standing Up to POTS</h3>
+          <p>Dr. Martín Miranda, from the UC School of Nursing, was awarded international funding by the organization Standing Up to POTS, the first time this fund has reached Latin America.</p>
+          <p>The project, developed in collaboration with faculty from the University of Calgary (Canada), aims to advance the diagnosis of postural orthostatic tachycardia syndrome (POTS) through arterial pressure waveform analysis and artificial intelligence. The research seeks to shorten time to diagnosis and improve quality of life with more precise, faster and less invasive tools. It will also help identify different subtypes of the disease, paving the way for more personalized treatments.</p>
+          <a href="https://www.instagram.com/p/DXutDckAaXq/">View on Instagram →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Want to join us?</h2>
+        <p>
+          We welcome undergraduate, MSc and PhD students and postdocs interested in physiology,
+          biomedical engineering, neuroscience or computational science. Send us your CV and a short
+          description of your interests.
+        </p>
+        <dl>
+          <dt>Email</dt>
+          <dd><a href="mailto:mlmiranda@uc.cl">mlmiranda@uc.cl</a></dd>
+          <dt>Address</dt>
+          <dd>School of Nursing<br>Pontificia Universidad Católica de Chile<br>Campus San Joaquín, Av. Vicuña Mackenna 4860<br>Macul, Santiago, Chile</dd>
+        </dl>
+      </div>
+      <div>
+        <iframe class="map" loading="lazy" title="Map"
+          src="https://maps.google.com/maps?q=Campus%20San%20Joaqu%C3%ADn%20UC%2C%20Av.%20Vicu%C3%B1a%20Mackenna%204860%2C%20Macul&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="support-band">
+    <div class="container">
+      <p class="eyebrow">With the support of</p>
+      <div class="support-logos">
+        <a href="https://disautonomia.cl/" title="Disautonomía Chile"><img src="assets/img/disautonomia-chile.png" alt="Disautonomía Chile"></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© <span id="year"></span> ANS Lab · Autonomic Physiology &amp; Computational Modeling</div>
+    <div><a href="#home">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
