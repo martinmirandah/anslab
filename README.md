@@ -1,6 +1,6 @@
 # ANS Lab — Sitio web
 
-Sitio del **ANS Lab · Autonomic Physiology & Computational Modeling**, publicado con GitHub Pages.
+Sitio del **ANS Lab · Autonomic Nervous System Laboratory**, publicado con GitHub Pages.
 
 ## Estructura
 - `index.html`: versión en inglés (principal); `es/index.html`: versión en español (al editar contenido, actualiza ambas).
