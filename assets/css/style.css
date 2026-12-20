@@ -54,7 +54,7 @@ h3 { font-size: 1.15rem; }
   background: linear-gradient(180deg, #fff 0%, var(--teal-light) 100%);
 }
 .hero-inner { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 48px; align-items: center; }
-.hero-logo { max-width: 520px; }
+.hero-logo { width: 100%; max-width: 520px; }
 .hero h1 { font-size: 2.4rem; margin-top: 0; }
 .hero p.lead { font-size: 1.15rem; color: var(--muted); }
 .btn {
