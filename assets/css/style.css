@@ -119,14 +119,15 @@ section.alt { background: var(--bg-alt); }
 /* Support band */
 .support-band { padding: 48px 0; border-top: 1px solid var(--border); text-align: center; }
 .support-band .eyebrow { margin-bottom: 18px; }
-.support-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 48px; }
+.support-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 32px 28px; }
 .support-item { display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; }
 .support-item span { font-size: .85rem; color: var(--teal, #3f7889); }
 .support-item:hover span { text-decoration: underline; }
-.support-logos img { height: 72px; width: auto; }
-.support-logos img.logo-tall { height: 104px; }
-.support-logos img.logo-dark { height: 60px; border-radius: 8px; }
-.support-logos img.logo-libin { height: 88px; }
+.support-logos img { height: 60px; width: auto; }
+.support-logos img.logo-tall { height: 88px; }
+.support-logos img.logo-dark { height: 50px; border-radius: 8px; }
+.support-logos img.logo-libin { height: 74px; }
+.support-logos img.logo-wide { height: 46px; }
 
 /* Team layout: centered titles and small groups */
 .team .eyebrow, .team h2, .team .subhead { text-align: center; }
